@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+
+
+
+int main()
+{
+    float player1Health = 50.0f;
+    float player2Health = 25.0f;
+    float* c = &player1Health;
+
+    float* currentHealthPlayer1 = &player1Health;
+    float* currentHealthPlayer2 = &player2Health;
+
+    cout << "player 1 Health: " << player1Health << endl;
+    cout << "player 2 Health: " << player2Health << endl;
+
+    cout << "Current Health Player 1: " << &currentHealthPlayer1 << endl;
+    cout << "Current Health Player 2: " << &currentHealthPlayer2 << endl;
+    return 0;
+}
